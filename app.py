@@ -14,7 +14,7 @@ st.set_page_config(page_title="Adaptive Learning Assistant")
 try:
     database.create_tables()
 except Exception as error:
-    st.error("Не вдалося підключитися до бази даних: " + str(error))
+    st.error("Не вдалося підключитися до бази даних!: " + str(error))
     st.stop()
 
 st.title("Adaptive Learning Assistant")
